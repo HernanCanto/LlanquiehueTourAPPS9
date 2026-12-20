@@ -1,0 +1,12 @@
+# DATOS DE PRUEBA DE LLANQUIHUE TOUR (EFT SEMANA 9)
+# Formatos:
+# CLIENTE;rut;nombre;email;calle;numero;ciudad;membresia;tours
+# EMPLEADO;rut;nombre;email;calle;numero;ciudad;cargo;sueldo
+# PROVEEDOR;rut;nombre;email;calle;numero;ciudad;servicio;empresa
+# PAQUETE;codigo;nombre;precio;dias
+
+CLIENTE;15.432.890-K;María González;maria.gonzalez@email.com;Av. Vicente Pérez Rosales;450;Llanquihue;VIP;5
+EMPLEADO;18.765.432-1;Carlos Silva;carlos.silva@llanquihuetour.cl;Calle Baquedano;120;Frutillar;Guía Turístico;850000
+PROVEEDOR;76.543.210-9;Hospedaje Volcán Osorno;contacto@volcanosorno.cl;Ruta 225 Km 40;S/N;Puerto Varas;Alojamiento;Hospedaje Osorno EIRL
+PAQUETE;TOUR-01;Paseo Lacustre Lago Llanquihue y Frutillar;45000;1
+PAQUETE;TOUR-02;Expedición Volcán Osorno y Saltos del Petrohué;85000;2
